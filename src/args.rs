@@ -9,10 +9,12 @@ pub enum Direction {
 #[derive(Parser)]
 #[command(version)]
 pub struct Args {
-    #[arg(short)]
+    /// Prints sent/received frames to STDOUT
+    #[arg(short, long)]
     pub verbose: bool,
 
-    #[arg(short)]
+    /// Prints a warning if a frame fails to send or if a received frame does not contain the expected data
+    #[arg(short, long)]
     pub warn: bool,
 
     pub interface: String,
