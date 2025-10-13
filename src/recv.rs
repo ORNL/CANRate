@@ -7,7 +7,7 @@ use anyhow::Context;
 use socketcan::{CanSocket, EmbeddedFrame, Frame, NonBlockingCan, Socket};
 
 pub fn recv(interface: &str, verbose: bool, warn: bool) -> anyhow::Result<()> {
-    let mut socket = CanSocket::open(&interface).context("failed to open CAN interface")?;
+    let mut socket = CanSocket::open(interface).context("failed to open CAN interface")?;
     socket.set_nonblocking(true)?;
 
     let one_second = Duration::from_secs(1);
@@ -68,11 +68,11 @@ pub fn recv(interface: &str, verbose: bool, warn: bool) -> anyhow::Result<()> {
                 .reduce(|acc, b| acc ^ b)
                 .unwrap();
 
-            for i in 0..data.len() {
+            for (i, byte) in data.iter().enumerate() {
                 if data[i] != checksum {
                     println!(
                         "Expected frame with ID {id:08X} at index {i} to be {checksum:02X} but got {:02X}",
-                        data[i]
+                        byte
                     );
                 }
             }

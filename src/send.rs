@@ -8,7 +8,7 @@ use anyhow::Context;
 use socketcan::{CanDataFrame, CanSocket, EmbeddedFrame, ExtendedId, Socket, id::CAN_MAX_DLEN};
 
 pub fn send(interface: &str, verbose: bool, warn: bool) -> anyhow::Result<()> {
-    let socket = CanSocket::open(&interface).context("failed to open CAN interface")?;
+    let socket = CanSocket::open(interface).context("failed to open CAN interface")?;
 
     let one_second = Duration::from_secs(1);
 
