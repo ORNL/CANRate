@@ -1,0 +1,22 @@
+Third-Party Libraries Used in This Project
+==========================================
+
+1. Library Name: Anyhow
+   License: Apache 2.0 License
+   Source: https://github.com/dtolnay/anyhow
+   License Text: https://www.apache.org/licenses/LICENSE-2.0.html
+   
+2. Library Name: clap
+   License: Apache 2.0 License
+   Source: https://github.com/clap-rs/clap
+   License Text: https://www.apache.org/licenses/LICENSE-2.0.html
+
+3. Library Name: nb
+   License: Apache 2.0 License
+   Source: https://github.com/rust-embedded/nb
+   License Text: https://www.apache.org/licenses/LICENSE-2.0.html
+
+4. Library Name: SocketCAN
+   License: MIT License
+   Source: https://github.com/socketcan-rs/socketcan-rs
+   License Text: https://github.com/socketcan-rs/socketcan-rs/blob/master/LICENSE
