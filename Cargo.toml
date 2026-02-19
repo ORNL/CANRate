@@ -4,8 +4,8 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
-anyhow = "1"
-clap = {version = "4", features = ["derive"]}
+anyhow = "1.0.100"
+clap = { version = "4.5.48", features = ["derive"] }
 clap_derive = "4.5.47"
-nb = "1"
-socketcan = "3"
+nb = "1.1.0"
+socketcan = "3.5.0"
